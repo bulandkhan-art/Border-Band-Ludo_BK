@@ -1,0 +1,6 @@
+{
+  "name": "Team Ludo 2v2",
+  "description": "A strategic 2v2 Team Ludo board game featuring teammate cooperation, border blockades, safe zones, and local multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
